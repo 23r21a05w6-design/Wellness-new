@@ -2,6 +2,7 @@ package com.example.wellness.model;
 
 import jakarta.persistence.*;
 import lombok.Data;
+import java.time.LocalDateTime;
 
 @Data
 @Entity
@@ -12,7 +13,12 @@ public class Session {
     private Long id;
 
     private Long userId;
+
     private Long practitionerId;
-    private String date;
+
+    private LocalDateTime dateTime;
+
     private String status;
+
+    private String notes;
 }
